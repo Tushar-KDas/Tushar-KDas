@@ -58,6 +58,7 @@ class VibeCoder {
     "Google Antigravity — agentic development environment",
     "ChatGPT · Gemini — ideation, code & problem solving",
     "GitHub Copilot — AI pair programming",
+    "Claude — personal AI assistant & automation partner (Aura)",
   ];
 
   whatIBuild: string[] = [
@@ -100,7 +101,7 @@ console.log(me.toString());
   "builder_stack": {
     "🤖 ai_crew": {
       "agentic_ide":  ["Google Antigravity"],
-      "assistants":   ["ChatGPT", "Gemini", "GitHub Copilot"],
+      "assistants":   ["ChatGPT", "Gemini", "GitHub Copilot", "Claude"],
       "method":       ["Vibe Coding", "Prompt Engineering", "AI Pair Programming"]
     },
     "🚀 what_comes_out": {
@@ -167,6 +168,8 @@ console.log(me.toString());
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-AI_Assistant-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Google Flow](https://img.shields.io/badge/Google_Flow-AI_Video_Lab-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 ### 🚀 Build Stack
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
