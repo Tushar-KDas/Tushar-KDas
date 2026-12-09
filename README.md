@@ -233,7 +233,7 @@ VIBE CODING PATH — IDEA TO PRODUCT
 | [🏢 KORMETRIX](https://github.com/Tushar-KDas/KORMETRIX) | Multi-tenant SaaS workforce management & HRMS — 6 role portals, geofenced attendance, BDT payroll, mobile sync | Next.js · TypeScript · Supabase · Flutter |
 | [🛡️ SIS CYBER FORTRESS](https://github.com/Tushar-KDas/SIS-CYBER-FORTRESS) | 12-in-1 enterprise cybersecurity ecosystem — web portal, REST API, 5-level RBAC, zero-knowledge security console | Next.js · NestJS · TypeScript · PostgreSQL |
 | [👗 Crown & Chic](https://github.com/Tushar-KDas/crown-and-chic) | Full-stack fashion & lifestyle e-commerce for Bangladesh — variant SKUs, cart drawer, wishlist, bKash/Nagad/Rocket/COD checkout | Next.js · React · TypeScript · Supabase |
-| [🌐 Personal Portfolio](https://tushar-portfolio-orpin-alpha.vercel.app/) | My official portfolio — education, courses, skills, projects & social links in one place (built with Google Antigravity) | Next.js · TypeScript · Tailwind CSS · Supabase |
+| [🌐 Personal Portfolio](https://tushar-kumar-das.vercel.app/) | My official portfolio — education, courses, skills, projects & social links in one place (built with Google Antigravity) | Next.js · TypeScript · Tailwind CSS · Supabase |
 
 ---
 
@@ -300,7 +300,7 @@ Where technology meets creativity:
 
 ## `$ connect --social`
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tushar-portfolio-orpin-alpha.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tushar-kumar-das.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tusharkumardas)
 [![Email](https://img.shields.io/badge/Email-Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tusharkumardas@outlook.com)
 [![YouTube](https://img.shields.io/badge/YouTube-ToonJhinuk-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCOrQgIhpYsYoaxjxmwhVwHQ)
