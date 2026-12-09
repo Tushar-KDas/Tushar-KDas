@@ -1,8 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=180&section=header&text=Tushar%20Kumar%20Das&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Vibe%20Coder%20%26%20AI%20Product%20Builder&descSize=16&descAlignY=56&animation=fadeIn" width="100%"/>
+<img src="./banner.png" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Vibe+Coder+%26+AI+Product+Builder;I+build+with+Antigravity+%C2%B7+ChatGPT+%C2%B7+Gemini;Idea+%E2%86%92+Prompt+%E2%86%92+Product;Graphic+Designer+since+2020" alt="Typing animation"/>
+
+<div align="center">
+
+![Role](https://img.shields.io/badge/VIBE_CODER-AI_PRODUCT_BUILDER-1f6feb?style=flat-square)
+![Status](https://img.shields.io/badge/STATUS-OPEN_TO_PROJECTS-2ea043?style=flat-square)
+![Focus](https://img.shields.io/badge/FOCUS-AI_PRODUCTS_%26_SAAS-161b22?style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=Tushar-KDas&color=0e75b6&style=flat-square&label=PROFILE+VIEWS)
+
+</div>
 
 </div>
 
